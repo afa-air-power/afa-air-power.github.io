@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <style>
+      .bg { fill: #050810; }
+      .primary { fill: #0af; }
+      .secondary { fill: #fff; }
+      .accent { fill: none; stroke: #0af; stroke-width: 1.2; opacity: 0.5; }
+      .dim { fill: none; stroke: #0af; stroke-width: 0.6; opacity: 0.25; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="400" height="400"/>
+
+  <!-- Hyperbolas xy=k centered at 200,200 -->
+  <path fill="none" stroke="#0af" stroke-width="0.6" opacity="0.25" d="M20,300 Q80,230 130,215 Q170,205 200,200 Q230,195 270,185 Q320,170 380,100"/>
+  <path fill="none" stroke="#0af" stroke-width="0.6" opacity="0.25" d="M20,100 Q80,170 130,185 Q170,195 200,200 Q230,205 270,215 Q320,230 380,300"/>
+  <path fill="none" stroke="#0af" stroke-width="0.6" opacity="0.15" d="M0,400 Q50,290 100,255 Q150,225 200,200 Q250,175 300,145 Q350,110 400,0"/>
+  <path fill="none" stroke="#0af" stroke-width="0.6" opacity="0.15" d="M0,0 Q50,110 100,145 Q150,175 200,200 Q250,225 300,255 Q350,290 400,400"/>
+  <path fill="none" stroke="#0af" stroke-width="0.6" opacity="0.18" d="M60,340 Q120,255 160,225 Q180,212 200,200 Q220,188 240,175 Q280,145 340,60"/>
+  <path fill="none" stroke="#0af" stroke-width="0.6" opacity="0.18" d="M60,60 Q120,145 160,175 Q180,188 200,200 Q220,212 240,225 Q280,255 340,340"/>
+
+  <!-- Outer hexagon shield — speed-cut left and right -->
+  <polygon class="accent" points="200,38 340,105 355,215 340,325 200,362 60,325 45,215 60,105"/>
+
+  <!-- Inner border -->
+  <polygon class="dim" points="200,52 328,112 342,215 328,318 200,348 72,318 58,215 72,112"/>
+
+  <!-- Background micro stars scattered top area -->
+  <polygon fill="#0af" opacity="0.15" points="70,60 71.5,64 76,65.5 71.5,67 70,71 68.5,67 64,65.5 68.5,64"/>
+  <polygon fill="#fff" opacity="0.12" points="95,42 96,45 99,46 96,47 95,50 94,47 91,46 94,45"/>
+  <polygon fill="#0af" opacity="0.18" points="130,48 131.5,52 136,53.5 131.5,55 130,59 128.5,55 124,53.5 128.5,52"/>
+  <polygon fill="#fff" opacity="0.10" points="165,38 166,41 169,42 166,43 165,46 164,43 161,42 164,41"/>
+  <polygon fill="#0af" opacity="0.13" points="230,40 231,43 234,44 231,45 230,48 229,45 226,44 229,43"/>
+  <polygon fill="#fff" opacity="0.16" points="268,44 269.5,48 274,49.5 269.5,51 268,55 266.5,51 262,49.5 266.5,48"/>
+  <polygon fill="#0af" opacity="0.12" points="305,38 306,41 309,42 306,43 305,46 304,43 301,42 304,41"/>
+  <polygon fill="#fff" opacity="0.18" points="332,55 333.5,59 338,60.5 333.5,62 332,66 330.5,62 326,60.5 330.5,59"/>
+  <polygon fill="#0af" opacity="0.10" points="355,80 356,83 359,84 356,85 355,88 354,85 351,84 354,83"/>
+  <polygon fill="#fff" opacity="0.14" points="80,88 81,91 84,92 81,93 80,96 79,93 76,92 79,91"/>
+  <polygon fill="#0af" opacity="0.11" points="178,30 179,33 182,34 179,35 178,38 177,35 174,34 177,33"/>
+  <polygon fill="#fff" opacity="0.13" points="320,82 321,85 324,86 321,87 320,90 319,87 316,86 319,85"/>
+  <polygon fill="#0af" opacity="0.09" points="112,32 113,35 116,36 113,37 112,40 111,37 108,36 111,35"/>
+  <polygon fill="#fff" opacity="0.11" points="288,32 289,35 292,36 289,37 288,40 287,37 284,36 287,35"/>
+
+  <!-- Stars — top row, angular 4-point -->
+  <!-- Star left -->
+  <polygon fill="#0af" opacity="0.9" points="148,74 152,84 162,88 152,92 148,102 144,92 134,88 144,84"/>
+  <!-- Star center -->
+  <polygon fill="#fff" points="200,62 205,75 218,80 205,85 200,98 195,85 182,80 195,75"/>
+  <!-- Star right -->
+  <polygon fill="#0af" opacity="0.9" points="252,74 256,84 266,88 256,92 252,102 248,92 238,88 248,84"/>
+
+  <!-- AFA Letters -->
+  <!-- Letter A left — clean sharp triangle with crossbar -->
+  <polygon fill="#0af" points="88,290 133,155 143,155 188,290 174,290 138,182 102,290"/>
+  <rect fill="#050810" x="100" y="238" width="76" height="100"/>
+  <rect fill="#0af"    x="107" y="238" width="62" height="11"/>
+
+  <!-- Letter F center -->
+  <rect fill="#fff" x="191" y="155" width="15" height="135"/>
+  <rect fill="#fff" x="191" y="155" width="48" height="13"/>
+  <rect fill="#fff" x="191" y="208" width="40" height="11"/>
+
+  <!-- Letter A right — mirror of left -->
+  <polygon fill="#0af" points="312,290 267,155 257,155 212,290 226,290 262,182 298,290"/>
+  <rect fill="#050810" x="224" y="238" width="76" height="100"/>
+  <rect fill="#0af"    x="231" y="238" width="62" height="11"/>
+
+  <!-- Corner markers — focus frame pointing inward -->
+  <polyline class="accent" points="20,35 20,20 35,20"/>
+  <polyline class="accent" points="380,35 380,20 365,20"/>
+  <polyline class="accent" points="20,365 20,380 35,380"/>
+  <polyline class="accent" points="380,365 380,380 365,380"/>
+
+  <!-- The future — bottom center -->
+  <!-- Flanking diamond accents -->
+  <polygon fill="#0af" opacity="0.4" points="68,381 72,377 76,381 72,385"/>
+  <polygon fill="#0af" opacity="0.4" points="324,381 328,377 332,381 328,385"/>
+  <!-- Flanking lines -->
+  <line fill="none" stroke="#0af" stroke-width="0.5" opacity="0.25" x1="78" y1="381" x2="118" y2="381"/>
+  <line fill="none" stroke="#0af" stroke-width="0.5" opacity="0.25" x1="282" y1="381" x2="322" y2="381"/>
+  <!-- Main text -->
+  <text x="200" y="386" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="15" letter-spacing="10"
+        fill="#ffffff" opacity="0.85">THE FUTURE</text>
+  <!-- Subtle glow repeat -->
+  <text x="200" y="386" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="15" letter-spacing="10"
+        fill="#0af" opacity="0.2">THE FUTURE</text>
+
+</svg>
