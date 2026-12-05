@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://afa-air-power.github.io/afa-air-power/">
+  <a href="https://afa-air-power.github.io/">
     <img src="https://img.shields.io/badge/site-visit-0b74c4?style=flat-square&logo=githubpages&logoColor=white" alt="Сайт-визитка">
   </a>
   <a href="assets/files/Andrey-Firstov-Resume.pdf">
@@ -56,7 +56,7 @@
 | **[Проектирование спутниковой группировки](https://github.com/afa-air-power/space_hakaton2026)** | JavaScript · graphs | Веб-сервис для КосмоХакатона: граф спутников, клиентов и шлюзов, моделирование отказов и метрики доступности. |
 | **[Задача трёх тел](https://github.com/afa-air-power/tree_body_problem)** | C · C++ · SFML | Численное моделирование гравитационного взаимодействия и визуализация траекторий в реальном времени. |
 | **[Сравнение алгоритмов сжатия](https://github.com/afa-air-power/data_experment_prack)** | C++20 | Стенд для RLE, LZW, Хаффмана и кодов Элиаса: замеры, CSV-выгрузка и графики на Python. |
-| **[Личный сайт и эта визитка](https://afa-air-power.github.io/afa-air-power/)** | Django · Flask · HTML | Путь от одного HTML-файла до Django-приложения и статической визитки с архивом документов и PDF-резюме. |
+| **[Личный сайт и эта визитка](https://afa-air-power.github.io/)** | Django · Flask · HTML | Путь от одного HTML-файла до Django-приложения и статической визитки с архивом документов и PDF-резюме. |
 | **Международные соревнования FIRA** | C++ · Python · ROS | Робот ROKI-2: алгоритмы управления, сенсоры и механика. 1 место в Weight Lifting, два 3 места. |
 
 ## Достижения
@@ -103,9 +103,8 @@
 └── README.md
 ```
 
-Этот репозиторий одновременно является профильным README на GitHub и
-исходником статической визитки для GitHub Pages. Сайт открывается по адресу
-<https://afa-air-power.github.io/afa-air-power/>.
+Этот репозиторий — исходник статической визитки для GitHub Pages.
+Сайт открывается по адресу <https://afa-air-power.github.io/>.
 
 ### Локальный просмотр
 
@@ -146,8 +145,7 @@ URL — в [`assets/files/README.md`](assets/files/README.md).
 Сборка не нужна — это чистый статический сайт, `.nojekyll` отключает
 обработку Jekyll. Pages настроен на ветку `main` / `/ (root)`.
 
-Если когда-нибудь понадобится адрес без пути `/afa-air-power/`, нужен
-отдельный репозиторий `afa-air-power.github.io` — но тогда этот репозиторий
-перестанет быть профильным README.
+Репозиторий называется `afa-air-power.github.io`, поэтому сайт открывается
+по корню домена `github.io`.
 
 </details>
