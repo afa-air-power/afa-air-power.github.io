@@ -38,20 +38,22 @@ python3 -m http.server 8000
 
 ## Публикация на GitHub Pages
 
-Сайт публикуется из репозитория
-[`afa-air-power/my_story`](https://github.com/afa-air-power/my_story).
+Чтобы сайт открывался по корню `https://afa-air-power.github.io/`, репозиторий
+должен называться `afa-air-power.github.io` (user site GitHub Pages).
 
-1. Загрузите файлы:
+1. Переименуйте репозиторий: **Settings → General → Repository name** →
+   `afa-air-power.github.io` → **Rename**.
+2. Обновите remote и запушьте:
    ```bash
-   git remote add origin git@github.com:afa-air-power/my_story.git
+   git remote set-url origin git@github.com:afa-air-power/afa-air-power.github.io.git
    git push -u origin main
    ```
-2. В репозитории откройте **Settings → Pages**.
-3. Выберите:
+3. В репозитории откройте **Settings → Pages**.
+4. Выберите:
    - **Source:** Deploy from a branch
    - **Branch:** `main` / `/ (root)`
-4. Сохраните. Сайт будет доступен по адресу
-   `https://afa-air-power.github.io/my_story/`.
+5. Сохраните. Сайт будет доступен по адресу
+   `https://afa-air-power.github.io/`.
 
 Сборка не нужна — это чистый статический сайт. `.nojekyll` отключает
 обработку Jekyll.
