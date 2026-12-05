@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Андрей Фирстов — резюме</title>
+  <meta name="description" content="Резюме Андрея Фирстова: Python/C++ разработчик, студент ИУ5 МГТУ им. Н. Э. Баумана, 19 лет.">
+  <style>
+    :root {
+      --ink: #1d242c;
+      --muted: #5e6873;
+      --line: #d8dee4;
+      --accent: #0b74c4;
+      --accent-soft: #e9f3fb;
+      --paper: #ffffff;
+      --bg: #e8e2d8;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: var(--bg); }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", Roboto, "DejaVu Sans", "Liberation Sans", Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: min(210mm, calc(100% - 32px));
+      margin: 18px auto 0;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      font-size: .82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(40, 30, 20, .06);
+    }
+
+    .toolbar button {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .sheet {
+      width: min(210mm, calc(100% - 32px));
+      min-height: 297mm;
+      margin: 18px auto 36px;
+      padding: 16mm 15mm 14mm;
+      background: var(--paper);
+      box-shadow: 0 24px 70px rgba(40, 30, 20, .16);
+    }
+
+    .cv-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8mm;
+      padding-bottom: 6mm;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .eyebrow {
+      margin: 0 0 2mm;
+      color: var(--accent);
+      font-size: .64rem;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 1.5mm;
+      font-size: 2.15rem;
+      line-height: 1;
+      letter-spacing: -.04em;
+    }
+
+    .role {
+      margin: 0;
+      color: var(--muted);
+      font-size: .92rem;
+      font-weight: 600;
+    }
+
+    .contacts {
+      min-width: 68mm;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: .74rem;
+      line-height: 1.65;
+      text-align: right;
+    }
+
+    .contacts li { white-space: nowrap; }
+    .contacts span {
+      display: inline-block;
+      min-width: 15mm;
+      margin-right: 2mm;
+      color: var(--muted);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .summary {
+      margin: 6mm 0 7mm;
+      padding: 4mm 5mm;
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      color: #303a44;
+      font-size: .92rem;
+    }
+
+    .summary p { margin: 0; }
+
+    .columns {
+      display: grid;
+      grid-template-columns: 1.55fr .85fr;
+      gap: 8mm;
+      align-items: start;
+    }
+
+    .section { margin-bottom: 6mm; }
+    .section:last-child { margin-bottom: 0; }
+
+    h2 {
+      margin: 0 0 2.5mm;
+      padding-bottom: 1mm;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink);
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .item {
+      margin-bottom: 3.2mm;
+      break-inside: avoid;
+    }
+
+    .item:last-child { margin-bottom: 0; }
+
+    .item__head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .item h3 {
+      margin: 0;
+      font-size: .88rem;
+      line-height: 1.25;
+    }
+
+    .item__stack {
+      flex: 0 0 auto;
+      color: var(--accent);
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .03em;
+    }
+
+    .item p {
+      margin: .6mm 0 0;
+      color: var(--muted);
+      font-size: .78rem;
+      line-height: 1.42;
+    }
+
+    .edu {
+      margin-bottom: 3.5mm;
+      break-inside: avoid;
+    }
+
+    .edu:last-child { margin-bottom: 0; }
+
+    .edu strong {
+      display: block;
+      font-size: .82rem;
+      line-height: 1.35;
+    }
+
+    .edu span {
+      color: var(--accent);
+      font-size: .68rem;
+      font-weight: 700;
+    }
+
+    .edu p {
+      margin: .5mm 0 0;
+      color: var(--muted);
+      font-size: .74rem;
+    }
+
+    .skills {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: .78rem;
+      line-height: 1.5;
+    }
+
+    .skills li {
+      margin-bottom: 2mm;
+      padding-bottom: 2mm;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .skills li:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+    .skills strong { display: block; color: var(--ink); font-size: .72rem; }
+    .skills span { color: var(--muted); }
+
+    .achievements {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: .79rem;
+      line-height: 1.45;
+    }
+
+    .achievements li {
+      position: relative;
+      margin-bottom: 2mm;
+      padding-left: 14mm;
+      break-inside: avoid;
+    }
+
+    .achievements li:last-child { margin-bottom: 0; }
+
+    .achievements li::before {
+      content: "";
+      position: absolute;
+      top: .55em;
+      left: 11.5mm;
+      width: 1.2mm;
+      height: 1.2mm;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .achievements b {
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: .68rem;
+      font-weight: 800;
+    }
+
+    .achievements--grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 8mm;
+    }
+
+    .achievements--grid li {
+      margin-bottom: 1.6mm;
+    }
+
+    .cv-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 10mm;
+      margin-top: 7mm;
+      padding-top: 3mm;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .66rem;
+    }
+
+    @media print {
+      @page { size: A4; margin: 12mm 13mm; }
+
+      html, body { background: #fff; }
+      .no-print { display: none !important; }
+      .sheet {
+        width: auto;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      body { font-size: 9.5pt; }
+      h1 { font-size: 1.95rem; }
+      .cv-head { padding-bottom: 3mm; }
+      .summary { margin: 3mm 0 4mm; padding: 3mm 4mm; font-size: .86rem; }
+      .columns { gap: 6mm; }
+      .section { margin-bottom: 4mm; }
+      h2 { margin-bottom: 2mm; }
+      .item { margin-bottom: 2.2mm; }
+      .item p { font-size: .73rem; line-height: 1.35; }
+      .edu { margin-bottom: 2.5mm; }
+      .skills li { margin-bottom: 1.4mm; padding-bottom: 1.4mm; }
+      .achievements { font-size: .74rem; }
+      .achievements li { margin-bottom: 1.2mm; break-inside: avoid; }
+      .achievements--grid { gap: 0 7mm; }
+      .cv-foot { display: none; }
+      a { color: inherit; text-decoration: none; }
+    }
+
+    @media (max-width: 720px) {
+      .cv-head { flex-direction: column; gap: 4mm; }
+      .contacts { text-align: left; }
+      .contacts li { white-space: normal; }
+      .columns { grid-template-columns: 1fr; }
+      .achievements--grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar no-print">
+    <a href="index.html">← На главную</a>
+    <button type="button" onclick="window.print()">Скачать PDF</button>
+  </div>
+
+  <main class="sheet">
+
+    <header class="cv-head">
+      <div>
+        <p class="eyebrow">Резюме · декабрь 2026</p>
+        <h1>Андрей Фирстов</h1>
+        <p class="role">Python / C++ разработчик · студент ИУ5 МГТУ им. Н. Э. Баумана</p>
+      </div>
+      <ul class="contacts">
+        <li><span>Telegram</span><a href="https://t.me/afa_air_power">@afa_air_power</a></li>
+        <li><span>Почта</span><a href="mailto:firstovandre800@gmail.com">firstovandre800@gmail.com</a></li>
+        <li><span>GitHub</span><a href="https://github.com/afa-air-power">github.com/afa-air-power</a></li>
+        <li><span>Возраст</span>19 лет</li>
+      </ul>
+    </header>
+
+    <div class="summary">
+      <p>
+        Разработчик на Python и C++. Учусь на факультете ИУ5 МГТУ им. Н. Э. Баумана,
+        до этого окончил информационно-технологический класс Физтех-лицея им. П. Л. Капицы.
+        Призёр региональных этапов ВСОШ по информатике и физике. Пишу компиляторы,
+        инструменты безопасности ML-моделей и графовые вычислительные ядра; довожу
+        проекты до тестов, CI и документации.
+      </p>
+    </div>
+
+    <div class="columns">
+      <div>
+        <section class="section">
+          <h2>Проекты</h2>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>AE Arch Engine</h3>
+              <span class="item__stack">C++23 · Python</span>
+            </div>
+            <p>Модульное вычислительное ядро с C ABI, Python-обвязкой и обучаемым графовым контуром; HIP-бэкенд для Vega 7.</p>
+          </article>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>Собственный язык программирования</h3>
+              <span class="item__stack">C++ · compiler</span>
+            </div>
+            <p>Лексер, парсер, AST-проверки, генератор ПОЛИЗ и стековая виртуальная машина на 16 регистров; 20 автотестов.</p>
+          </article>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>ML Security Pipeline</h3>
+              <span class="item__stack">Python · CI/CD</span>
+            </div>
+            <p>Сканер ML-моделей и кода-обёртки: пять контуров проверок, кэш по SHA-256, триаж находок и отчёты для GitLab CI.</p>
+          </article>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>Симулятор городского перекрёстка</h3>
+              <span class="item__stack">Python · pygame</span>
+            </div>
+            <p>Адаптивные светофоры, пешеходы и разные типы машин; сценарии задаются естественным языком через LLM.</p>
+          </article>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>Проектирование спутниковой группировки</h3>
+              <span class="item__stack">JavaScript · graphs</span>
+            </div>
+            <p>Веб-сервис для КосмоХакатона: граф спутников, клиентов и шлюзов, моделирование отказов и метрики доступности.</p>
+          </article>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>Задача трёх тел</h3>
+              <span class="item__stack">C · C++ · SFML</span>
+            </div>
+            <p>Численное моделирование гравитационного взаимодействия и визуализация траекторий в реальном времени.</p>
+          </article>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>Сравнение алгоритмов сжатия</h3>
+              <span class="item__stack">C++20</span>
+            </div>
+            <p>RLE, LZW в нескольких вариантах, Хаффман и коды Элиаса: замеры, CSV-выгрузка и графики на Python.</p>
+          </article>
+
+          <article class="item">
+            <div class="item__head">
+              <h3>Парсер новостей Пензы</h3>
+              <span class="item__stack">Python · Telegram</span>
+            </div>
+            <p>Сбор новостей, фильтрация по ключевым словам и уведомления в Telegram без повторных сообщений.</p>
+          </article>
+        </section>
+
+      </div>
+
+      <aside>
+        <section class="section">
+          <h2>Образование</h2>
+          <div class="edu">
+            <span>2026 — н. в.</span>
+            <strong>МГТУ им. Н. Э. Баумана</strong>
+            <p>Факультет ИУ5 «Информатика и системы управления».</p>
+          </div>
+          <div class="edu">
+            <span>2024 — 2026</span>
+            <strong>Физтех-лицей им. П. Л. Капицы</strong>
+            <p>Информационно-технологический класс.</p>
+          </div>
+          <div class="edu">
+            <span>2021 — 2024</span>
+            <strong>Губернский лицей, Пенза</strong>
+            <p>Физико-математический профиль.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Навыки</h2>
+          <ul class="skills">
+            <li><strong>Языки</strong><span>Python, C++, C, JavaScript, SQL</span></li>
+            <li><strong>Backend</strong><span>Flask, Django, REST, Linux, Nginx</span></li>
+            <li><strong>Инструменты</strong><span>Git, CMake, pybind11, pytest, GitLab CI</span></li>
+            <li><strong>Интересы</strong><span>компиляторы, виртуальные машины, ML-security, графовые алгоритмы</span></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <section class="section">
+      <h2>Достижения и активность</h2>
+      <ul class="achievements achievements--grid">
+        <li><b>2026</b>Призёр регионального этапа ВСОШ по информатике (программирование).</li>
+        <li><b>2025</b>Призёр регионального этапа ВСОШ по информатике и олимпиады «Физтех»; диплом II степени ВКОШП.</li>
+        <li><b>2025</b>FIRA (Тайвань): 1 место в Weight Lifting, 3 места в All Round и Marathon.</li>
+        <li><b>2025</b>Финалист конференции «Старт в инновации».</li>
+        <li><b>2024</b>1 место на региональном этапе ВСОШ по информатике среди 9–10 классов.</li>
+        <li><b>2024</b>Призёр олимпиад «Будущие исследователи — будущее науки» и «Шаг в будущее».</li>
+        <li><b>2024</b>Яндекс Лицей и Сириус.Курсы — обучение с отличием.</li>
+        <li><b>2024</b>Финалист олимпиады «Технокубок».</li>
+        <li><b>2024</b>Активист года (Губернский лицей).</li>
+        <li><b>2022</b>Призёр Software Engineering Cup 2022.</li>
+      </ul>
+    </section>
+
+    <footer class="cv-foot">
+      <span>Актуально на декабрь 2026</span>
+      <span>Полная версия: <a href="index.html">index.html</a> · PDF: <a href="assets/files/Andrey-Firstov-Resume.pdf">Andrey-Firstov-Resume.pdf</a></span>
+    </footer>
+
+  </main>
+
+</body>
+</html>

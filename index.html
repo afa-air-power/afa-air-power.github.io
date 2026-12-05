@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Андрей Фирстов — Python / C++ разработчик</title>
-  <meta name="description" content="Визитка Андрея Фирстова: разработчик Python/C++, призёр олимпиад по информатике и физике, автор собственного языка программирования, участник FIRA.">
+  <title>Андрей Фирстов — Python / C++ разработчик, ИУ5 МГТУ им. Н. Э. Баумана</title>
+  <meta name="description" content="Визитка Андрея Фирстова: 19 лет, студент ИУ5 МГТУ им. Н. Э. Баумана, разработчик Python/C++, призёр олимпиад по информатике и физике, автор компилятора, ML-security и графовых проектов.">
   <meta name="theme-color" content="#10161e">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="assets/style.css">
@@ -13,12 +13,12 @@
 
   <div class="wrap">
     <nav class="topbar" aria-label="Навигация">
-      <a class="topbar__brand" href="#top">АФ</a>
       <div class="topbar__nav">
         <a href="#about">Обо мне</a>
         <a href="#projects">Проекты</a>
         <a href="#story">Достижения</a>
         <a href="#contacts">Контакты</a>
+        <a href="assets/files/Andrey-Firstov-Resume.pdf">Резюме</a>
       </div>
     </nav>
   </div>
@@ -30,12 +30,13 @@
         <div>
           <p class="eyebrow">визитка</p>
           <h1>Андрей Фирстов</h1>
-          <p class="hero__role">Python / C++ разработчик · олимпиадник · робототехника</p>
+          <p class="hero__role">19 лет · Python / C++ разработчик · студент ИУ5 МГТУ им. Н. Э. Баумана</p>
           <p class="hero__lead">
             Прошлое изменить нельзя, можно лишь нанести новый слой поверх старой картины.
             Люблю задачи, где нужно не просто написать код, а разобраться, как всё устроено внутри.
           </p>
           <div class="links">
+            <a class="btn btn--ghost" href="assets/files/Andrey-Firstov-Resume.pdf">Резюме PDF</a>
             <a class="btn btn--ghost" href="https://t.me/afa_air_power">Telegram</a>
             <a class="btn btn--ghost" href="https://vk.com/afa_air_power">ВКонтакте</a>
             <a class="btn btn--ghost" href="https://github.com/afa-air-power">GitHub</a>
@@ -60,37 +61,38 @@
       <div class="about-grid">
         <div class="panel about-text">
           <p>
-            Меня зовут Андрей Фирстов. Я разработчик на Python и C++, учусь в
-            информационно-технологическом классе Физтех-лицея им. П. Л. Капицы.
+            Меня зовут Андрей Фирстов, мне 19 лет. Я разработчик на Python и C++,
+            учусь на факультете ИУ5 МГТУ им. Н. Э. Баумана. До этого окончил
+            информационно-технологический класс Физтех-лицея им. П. Л. Капицы.
           </p>
           <p>
             Начал с Кванториума и 3D-моделирования, в 2021 году пришёл в Python,
             а дальше — олимпиады, коммерческие проекты и собственный язык программирования.
             Мне интересно то, что находится «под капотом»: компиляторы и виртуальные машины,
-            бэкенд, базы данных и безопасность веб-приложений.
+            бэкенд, базы данных, безопасность ML-моделей и графовые алгоритмы.
           </p>
           <p>
-            Сейчас развиваюсь в backend-разработке, участвую в олимпиадах по информатике
-            и физике и делаю проекты, которые можно потрогать руками.
+            Сейчас совмещаю учёбу с проектами: развиваю компилятор, ML-security-сканер
+            и графовое вычислительное ядро, участвую в хакатонах и олимпиадах.
           </p>
         </div>
 
         <div class="facts" aria-label="Ключевые факты">
           <div class="fact">
+            <span>Возраст</span>
+            <strong>19 лет</strong>
+          </div>
+          <div class="fact">
             <span>Учёба</span>
-            <strong>Физтех-лицей им. П. Л. Капицы, ИТ-класс</strong>
+            <strong>МГТУ им. Н. Э. Баумана, факультет ИУ5</strong>
           </div>
           <div class="fact">
             <span>Олимпиады</span>
             <strong>Призёр региональных этапов ВСОШ по информатике и физике</strong>
           </div>
           <div class="fact">
-            <span>Проекты</span>
-            <strong>Свой язык программирования, сайт, Telegram-бот Courses</strong>
-          </div>
-          <div class="fact">
             <span>Стек</span>
-            <strong>Python · C++ · Flask · Django · SQL · Linux · Nginx</strong>
+            <strong>Python · C++ · C · JavaScript · Flask · Django · SQL · Linux · Git</strong>
           </div>
         </div>
       </div>
@@ -102,60 +104,190 @@
           <p class="eyebrow eyebrow--dark">что делал</p>
           <h2 id="projects-title">Проекты</h2>
         </div>
-        <p>От компилятора и виртуальной машины до веб-платформы и роботов.</p>
+        <p>10 проектов с кодом на GitHub — от компилятора и ML-security до симуляторов и учебных работ.</p>
       </div>
 
       <div class="projects">
         <article class="project">
-          <p class="project__kicker">C++ · Python · compiler design</p>
+          <p class="project__kicker">C++23 · Python · graph AI</p>
+          <h3>AE Arch Engine — графовое ядро</h3>
+          <p>
+            Модульное вычислительное ядро на C++23 с C ABI и Python-обвязкой.
+            Внутри — графовые алгоритмы, морфемный анализ, RAG-центроиды и обучаемый
+            графовый контур; есть HIP-бэкенд для Vega 7.
+          </p>
+          <div class="tags">
+            <span class="tag">C++23</span>
+            <span class="tag">CMake</span>
+            <span class="tag">pybind11</span>
+            <span class="tag">HIP</span>
+            <span class="tag">Graph ML</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power/AE_arch_engine">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">C++ · compiler design</p>
           <h3>Собственный язык программирования</h3>
           <p>
-            C-подобный язык с полным циклом реализации: лексер, парсер, семантическая
-            проверка через AST, компиляция в байт-код и виртуальная машина для его исполнения.
+            Компилятор C-подобного языка: лексер, парсер, проверки по AST, генератор
+            ПОЛИЗ и стековая виртуальная машина на 16 регистров. Функции, структуры,
+            циклы, ввод-вывод и 20 автотестов.
           </p>
           <div class="tags">
             <span class="tag">Lexer</span>
             <span class="tag">Parser</span>
             <span class="tag">AST</span>
-            <span class="tag">Bytecode</span>
+            <span class="tag">ПОЛИЗ</span>
             <span class="tag">VM</span>
           </div>
-          <a class="project__link" href="https://github.com/afa-air-power/my_lang_ftl_prack/tree/beta">Посмотреть на GitHub →</a>
+          <a class="project__link" href="https://github.com/afa-air-power/my_lang_ftl_prack">Посмотреть на GitHub →</a>
         </article>
 
         <article class="project">
-          <p class="project__kicker">Flask · Django · SQL · Nginx</p>
-          <h3>Личный сайт</h3>
+          <p class="project__kicker">Python · ML security · CI/CD</p>
+          <h3>ML Security Pipeline</h3>
           <p>
-            Сайт-платформа с достижениями, проектами, календарём и личным кабинетом.
-            Прошёл путь от одного HTML-файла до Django-приложения с авторизацией,
-            защитой от медленных соединений и rate limits.
+            Сканер безопасности ML-моделей и кода-обёртки: веса, чат-шаблоны,
+            зависимости, секреты, инъекции и опасные операции. Пять контуров,
+            кэш по SHA-256, триаж находок и отчёты для GitLab CI.
           </p>
           <div class="tags">
             <span class="tag">Python</span>
-            <span class="tag">Flask</span>
-            <span class="tag">Django</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Linux</span>
+            <span class="tag">SAST</span>
+            <span class="tag">ML</span>
+            <span class="tag">GitLab CI</span>
           </div>
-          <a class="project__link" href="https://github.com/afa-air-power">Другие проекты на GitHub →</a>
+          <a class="project__link" href="https://github.com/afa-air-power/ml_security">Посмотреть на GitHub →</a>
         </article>
 
         <article class="project">
-          <p class="project__kicker">Python · aiogram · SQL</p>
-          <h3>Courses — система тестирований</h3>
+          <p class="project__kicker">Python · pygame · simulation</p>
+          <h3>Симулятор городского перекрёстка</h3>
           <p>
-            Telegram-бот для проведения тестирований: создание тестов, управление
-            результатами и автоматическая генерация отчётов. Финалист конференции
-            «Старт в инновации».
+            Симуляция трафика с адаптивными светофорами, пешеходами и разными типами
+            машин. Сценарии задаются естественным языком через LLM, поведение покрыто
+            тестами.
           </p>
           <div class="tags">
-            <span class="tag">aiogram</span>
-            <span class="tag">AsyncIO</span>
-            <span class="tag">Telegram Bot API</span>
-            <span class="tag">SQL</span>
+            <span class="tag">Python</span>
+            <span class="tag">pygame</span>
+            <span class="tag">LLM</span>
+            <span class="tag">pytest</span>
           </div>
-          <a class="project__link" href="https://t.me/courses_ftl_bot">Попробовать в Telegram →</a>
+          <a class="project__link" href="https://github.com/afa-air-power/transport_simulatio">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">JavaScript · graphs · КосмоХакатон 2026</p>
+          <h3>Проектирование спутниковой группировки</h3>
+          <p>
+            Веб-сервис для хакатона: строит граф спутников, клиентов и шлюзов,
+            моделирует отказы и считает доступность связи, перерывы и длину маршрутов.
+          </p>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Graph</span>
+            <span class="tag">Routing</span>
+            <span class="tag">Metrics</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power/space_hakaton2026">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">C · C++ · SFML · physics</p>
+          <h3>Задача трёх тел</h3>
+          <p>
+            Численное моделирование гравитационного взаимодействия трёх тел на C
+            и визуализация траекторий на C++/SFML в реальном времени.
+          </p>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">SFML</span>
+            <span class="tag">Numerical methods</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power/tree_body_problem">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">C++20 · compression · benchmarking</p>
+          <h3>Сравнение алгоритмов сжатия</h3>
+          <p>
+            Стенд для RLE, LZW (базовый, со сбросом словаря, без ограничения и с кодами
+            Элиаса) и Хаффмана: замеры, CSV-выгрузка и графики на Python.
+          </p>
+          <div class="tags">
+            <span class="tag">C++20</span>
+            <span class="tag">RLE</span>
+            <span class="tag">LZW</span>
+            <span class="tag">Huffman</span>
+            <span class="tag">CMake</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power/data_experment_prack">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">Python · parsing · Telegram</p>
+          <h3>Парсер новостей Пензы</h3>
+          <p>
+            Собирает новости городского сайта, ищет заданные ключевые слова и присылает
+            уведомления в Telegram. Помнит уже отправленные статьи, чтобы не дублировать
+            сообщения.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">BeautifulSoup</span>
+            <span class="tag">Telegram</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power/news_parser_pnz">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">Python · Telegram · education</p>
+          <h3>Courses — система тестирований</h3>
+          <p>
+            Telegram-бот для проведения тестов: категории, вопросы, подсчёт результата
+            и отправка отчётов в канал. Школьный проект, финалист «Старта в инновации».
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Telegram Bot API</span>
+            <span class="tag">JSON</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power/testing_system">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">C · ИУ5 · учебные работы</p>
+          <h3>Лабораторные по теории информатики</h3>
+          <p>
+            11 лабораторных работ первого семестра ИУ5: задачи на C, отчёты и блок-схемы.
+            Массивы, строки, файлы и численные алгоритмы.
+          </p>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">Algorithms</span>
+            <span class="tag">BMSTU</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power/vus_teor_infa_first_semester">Посмотреть на GitHub →</a>
+        </article>
+
+        <article class="project">
+          <p class="project__kicker">Django · Flask · HTML · GitHub Pages</p>
+          <h3>Личный сайт и эта визитка</h3>
+          <p>
+            Прошёл путь от одного HTML-файла до Django-приложения с авторизацией,
+            календарём и rate limits. Текущая версия — статическая визитка
+            с локальным архивом дипломов и резюме в PDF для GitHub Pages.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Django</span>
+            <span class="tag">HTML</span>
+            <span class="tag">GitHub Pages</span>
+          </div>
+          <a class="project__link" href="https://github.com/afa-air-power">Профиль на GitHub →</a>
         </article>
 
         <article class="project">
@@ -204,7 +336,7 @@
         <ul class="timeline__list">
           <li>Начало изучения языка программирования Python.</li>
           <li>
-            <a href="http://licpnz.ru/index/spisok_uchashhikhsja_2021_2022/0-720">Поступление в Губернский лицей</a>.
+            <a href="assets/files/2021-gubernsky-lyceum-list.pdf">Поступление в Губернский лицей</a>.
             Из-за нехватки времени завершил обучение в Кванториуме — за три года 5 успешных защит проектов.
           </li>
         </ul>
@@ -228,12 +360,12 @@
           <li>Начало работы над коммерческими проектами.</li>
           <li>Призёр регионального этапа Всероссийской олимпиады школьников по физике.</li>
           <li>
-            <a href="https://minobr.pnzreg.ru/taill/vserossiyskaya-olimpiada-shkolnikov/rezultaty-vserossiyskoy-olimpiady-shkolnikov-v-penzenskoy-oblasti/2022-2023/%D0%BF%D0%BE%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B52022-2023.pdf">
+            <a href="assets/files/2023-vsosh-informatika-regional.pdf">
               4 место среди учеников 9–11 классов на региональном этапе ВсОШ по информатике
             </a>.
           </li>
           <li>
-            <a href="https://edu.sirius.online/certificate_kj0445Pj">Завершил курс «Введение в программирование на языке C++ v1.6» с отличием</a>.
+            <a href="assets/files/2023-sirius-cpp-v1.6.pdf">Завершил курс «Введение в программирование на языке C++ v1.6» с отличием</a>.
           </li>
         </ul>
 
@@ -242,40 +374,40 @@
         </div>
         <ul class="timeline__list">
           <li>
-            <a href="https://minobr.pnzreg.ru/taill/vserossiyskaya-olimpiada-shkolnikov/rezultaty-vserossiyskoy-olimpiady-shkolnikov-v-penzenskoy-oblasti/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%20%D0%B6%D1%8E%D1%80%D0%B8%20%D0%BF%D0%BE%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8E%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D0%BE%D0%B2%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%80%D0%B5%D0%B3%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%92%D0%A1%D0%9E%D0%A8%202023-2024%20%D1%83%D1%87%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B5%20%D0%B8%20%D0%98%D0%9A%D0%A2.pdf">
+            <a href="assets/files/2024-vsosh-informatika-regional-protocol.pdf">
               1 место на региональном этапе ВсОШ по информатике среди 9 и 10 классов
             </a>.
           </li>
           <li>Призёр регионального этапа Всероссийской олимпиады по физике.</li>
           <li>
-            <a href="https://diploma.rsr-olymp.ru/files/rsosh-diplomas-static/compiled-storage-2024/by-code/363960050942/color.pdf">
+            <a href="assets/files/2024-bifn-fizika-diploma.pdf">
               Призёр олимпиады «Будущие исследователи — будущее науки» по физике
             </a>.
           </li>
           <li>
-            <a href="https://diploma.rsr-olymp.ru/files/rsosh-diplomas-static/compiled-storage-2024/by-code/363945177070/color.pdf">
+            <a href="assets/files/2024-shag-v-buduschee-informatika-diploma.pdf">
               Призёр олимпиады «Шаг в будущее» по информатике
             </a>.
           </li>
           <li><a href="https://techdolina.kaspersky.ru/">Участие в офлайн-смене «Долины технологий»</a>.</li>
           <li>
-            <a href="https://codeforces.com/spectator/ranklist/eabcd6f8520c6ce6e4afec7ddd93c568">
+            <a href="assets/files/2024-codeforces-regional-olympiad.pdf">
               1 место среди учеников 9–10 классов на региональной олимпиаде
             </a>.
           </li>
           <li>Поступление в информационно-технологический класс Физтех-лицея им. П. Л. Капицы.</li>
           <li>
-            <a href="https://lms.yandex.ru/certificate/check/?certNumber=2301201887&amp;lastName=%D0%A4%D0%B8%D1%80%D1%81%D1%82%D0%BE%D0%B2">
+            <a href="assets/files/2024-yandex-lyceum-python.pdf">
               Закончил первый год обучения в Яндекс Лицее с отличием
             </a>.
           </li>
           <li>
-            <a href="https://edu.sirius.online/certificate_8XbL4KAr">
+            <a href="assets/files/2024-sirius-cpp-algorithms-v1.7.pdf">
               Завершил курс «Введение в алгоритмы на языке C++ v1.7» с отличием
             </a>.
           </li>
           <li>
-            <a href="https://edu.sirius.online/certificate_VrM2wMyj">
+            <a href="assets/files/2024-sirius-cpp-v1.8.pdf">
               Завершил курс «Введение в программирование на языке C++ v1.8» с отличием
             </a>.
           </li>
@@ -292,7 +424,7 @@
         </div>
         <ul class="timeline__list">
           <li>
-            <a href="https://olympmo.ru/news_img/20242025/vos/reg/results/itog-results-vos-reg-iikt-2025-points.pdf">
+            <a href="assets/files/2025-vsosh-informatika-regional.pdf">
               Призёр регионального этапа ВСОШ по информатике
             </a>.
           </li>
@@ -308,12 +440,12 @@
             </details>
           </li>
           <li>
-            <a href="https://diploma.rsr-olymp.ru/files/rsosh-diplomas-static/compiled-storage-2025/by-code/394025279080/color.pdf">
+            <a href="assets/files/2025-fizteh-diploma.pdf">
               Призёр олимпиады «Физтех»
             </a>.
           </li>
           <li>
-            <a href="https://vk.com/photo-63282215_457265156?all=1">Призёр 2 степени ВКОШП</a>.
+            <a href="assets/files/2025-vkoshp-diploma-2-degree.jpg">Призёр 2 степени ВКОШП</a>.
           </li>
           <li>
             <a href="https://github.com/afa-air-power/my_lang_ftl_prack/tree/beta">
@@ -327,8 +459,13 @@
           <h3>2026</h3>
         </div>
         <ul class="timeline__list">
+          <li>Окончил Физтех-лицей им. П. Л. Капицы.</li>
           <li>
-            <a href="https://olympmo.ru/news_img/20252026/vos/reg/results/itog-results-vos-reg-iikt-prog-2026-1.pdf">
+            Поступил в МГТУ им. Н. Э. Баумана на факультет ИУ5
+            «Информатика и системы управления».
+          </li>
+          <li>
+            <a href="assets/files/2026-vsosh-informatika-regional.pdf">
               Призёр регионального этапа ВСОШ по информатике (профиль — программирование)
             </a>.
           </li>
@@ -345,6 +482,7 @@
           <p>Открыт к проектам, олимпиадам и интересным задачам. Пишите в Telegram или на почту.</p>
         </div>
         <div class="links">
+          <a class="btn" href="assets/files/Andrey-Firstov-Resume.pdf">Резюме PDF</a>
           <a class="btn" href="https://t.me/afa_air_power">Telegram</a>
           <a class="btn" href="https://vk.com/afa_air_power">ВКонтакте</a>
           <a class="btn" href="mailto:firstovandre800@gmail.com">Почта</a>
@@ -361,7 +499,7 @@
   </footer>
 
   <script>
-    for (const link of document.querySelectorAll('a[href^="http"]')) {
+    for (const link of document.querySelectorAll('a[href^="http"], a[href^="assets/files/"]')) {
       link.target = '_blank';
       link.rel = 'noopener';
     }
