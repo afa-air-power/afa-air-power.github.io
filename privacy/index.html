@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var dark = stored === 'dark' || (stored !== 'light'
+          && window.matchMedia
+          && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) {}
+    })();
+  </script>
+  <title>Политика конфиденциальности — приложения AFA</title>
+  <meta name="description" content="Политика конфиденциальности приложений AFA: AFA.files, AFA.files TV, AFA Notes, AFA Calendar и AFA Keyboard. Локальная обработка данных, отсутствие рекламы, аналитики и слежки.">
+  <meta name="theme-color" content="#faebd7" id="theme-color">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .policy-hero {
+      padding: clamp(24px, 4vw, 40px);
+      margin-bottom: 26px;
+    }
+    .policy-hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      line-height: 1.1;
+    }
+    .policy-hero p { margin: 0; color: #c8d3df; max-width: 78ch; }
+    .policy-hero .policy-meta {
+      margin-top: 16px;
+      color: #9fd8ff;
+      font-size: .84rem;
+      letter-spacing: .02em;
+    }
+    .policy-toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .policy-toc a {
+      display: inline-block;
+      padding: 7px 12px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 999px;
+      color: #e9f4ff;
+      font-size: .82rem;
+      text-decoration: none;
+    }
+    .policy-toc a:hover { border-color: var(--cyan); color: #fff; }
+    .policy-section { margin: 34px 0; }
+    .policy-section h2 {
+      margin: 0 0 12px;
+      font-size: clamp(1.35rem, 3vw, 1.9rem);
+      letter-spacing: -.02em;
+    }
+    .policy-section h3 {
+      margin: 22px 0 8px;
+      font-size: 1.05rem;
+    }
+    .policy-section p { margin: 0 0 12px; }
+    .policy-card {
+      padding: clamp(18px, 3vw, 28px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--paper);
+      box-shadow: var(--project-shadow);
+    }
+    .policy-card + .policy-card { margin-top: 18px; }
+    .policy-card h2 { margin-top: 0; }
+    .policy-card h3 { margin-top: 20px; }
+    .policy-card h3:first-of-type { margin-top: 8px; }
+    .policy-list { margin: 0 0 14px; padding-left: 1.25em; }
+    .policy-list li { margin: 4px 0; }
+    .policy-list li:last-child { margin-bottom: 0; }
+    .policy-table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+    .policy-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .94rem;
+    }
+    .policy-table th,
+    .policy-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    .policy-table th {
+      color: var(--muted);
+      font-size: .78rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .policy-table tr:last-child td { border-bottom: 0; }
+    .policy-table code {
+      font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+      font-size: .88em;
+      background: var(--hover);
+      border-radius: 6px;
+      padding: 1px 5px;
+      word-break: break-word;
+    }
+    .policy-badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--tag-ink);
+      font-size: .76rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .policy-note {
+      padding: 12px 14px;
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--soft-ink);
+      font-size: .94rem;
+    }
+    .policy-footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .policy-hero .links { margin-top: 18px; }
+    @media (max-width: 520px) {
+      .policy-table { font-size: .88rem; }
+      .policy-table th, .policy-table td { padding: 8px 9px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap" id="top">
+    <div class="topbar">
+      <a class="topbar__brand" href="../" aria-label="На главную">AFA</a>
+      <nav class="topbar__nav" aria-label="Навигация">
+        <a href="../">Главная</a>
+        <a href="#files">AFA.files</a>
+        <a href="#notes">AFA Notes</a>
+        <a href="#calendar">AFA Calendar</a>
+        <a href="#keyboard">AFA Keyboard</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" title="Тёмная тема">
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/>
+        </svg>
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <header class="wrap">
+    <div class="policy-hero hero">
+      <div style="position: relative;">
+        <p class="eyebrow">AFA · документы</p>
+        <h1>Политика конфиденциальности</h1>
+        <p>
+          Эта политика описывает, как приложения линейки AFA обрабатывают информацию.
+          Главный принцип простой: приложения работают локально на устройстве пользователя,
+          не требуют регистрации и не передают данные разработчику. Мы не используем рекламу,
+          аналитику и трекинг.
+        </p>
+        <p class="policy-meta">Дата вступления в силу: 25 декабря 2026 г.</p>
+        <ul class="policy-toc" aria-label="Содержание">
+          <li><a href="#general">Общие положения</a></li>
+          <li><a href="#files">AFA.files / TV</a></li>
+          <li><a href="#notes">AFA Notes</a></li>
+          <li><a href="#calendar">AFA Calendar</a></li>
+          <li><a href="#keyboard">AFA Keyboard</a></li>
+          <li><a href="#shared">Права и удаление</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <div class="links">
+          <a class="btn btn--ghost" href="../">На главную</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="policy-section policy-card" id="general">
+      <h2>Общие положения</h2>
+      <p>
+        Политика распространяется на мобильные приложения и версию для телевизоров:
+      </p>
+      <div class="policy-table-wrap">
+        <table class="policy-table">
+          <thead>
+            <tr>
+              <th>Приложение</th>
+              <th>Пакет</th>
+              <th>Назначение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>AFA.files</strong></td>
+              <td><code>ru.afa.android.files</code></td>
+              <td>Локальный файловый менеджер, архивы, поиск и RAG, локальная сеть</td>
+            </tr>
+            <tr>
+              <td><strong>AFA.files TV</strong></td>
+              <td><code>ru.afa.android.files.tv</code></td>
+              <td>Файловый менеджер для Android TV с управлением с пульта</td>
+            </tr>
+            <tr>
+              <td><strong>AFA Notes</strong></td>
+              <td><code>ru.afa.android.notes</code></td>
+              <td>Локальные заметки: текст, рукопись, аудио, математика, документы</td>
+            </tr>
+            <tr>
+              <td><strong>AFA Calendar</strong></td>
+              <td><code>ru.afa.android.calendar</code></td>
+              <td>Локальный календарь: события, планы, напоминания, граф событий</td>
+            </tr>
+            <tr>
+              <td><strong>AFA Keyboard</strong></td>
+              <td><code>ru.afa.android.keyboard</code></td>
+              <td>Локальная клавиатура с подсказками, темами и словарём</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="policy-list">
+        <li><strong>Нет учётных записей и облака разработчика.</strong> Приложения не требуют регистрации, не создают профиль пользователя и не отправляют содержимое файлов, заметок, событий или ввода на серверы разработчика.</li>
+        <li><strong>Нет рекламы, аналитики и трекинга.</strong> В приложениях нет рекламных, аналитических и crash-репортинг SDK; мы не собираем идентификаторы устройства, статистику использования и не отслеживаем поведение.</li>
+        <li><strong>Данные остаются на устройстве.</strong> Пользовательские данные, настройки, кэши и локальные индексы хранятся в приватной папке приложения на устройстве (или в выбранной пользователем папке/файле).</li>
+        <li><strong>Передача только по действию пользователя.</strong> Сеть используется только для явно запущенных пользователем функций: локальная синхронизация в одной сети, подключение к сетевым хранилищам, трансляция на ТВ/Chromecast, импорт по ссылке, синхронизация с Google Календарём, запрос погоды. Подробности ниже.</li>
+        <li><strong>Продажа и передача третьим лицам отсутствуют.</strong> Мы не продаём, не передаём и не раскрываем данные рекламным сетям, брокерам данных или иным третьим лицам.</li>
+        <li><strong>Разрешения можно отозвать.</strong> Любое разрешение Android можно отозвать в настройках системы; приложения продолжат работать в доступном объёме. Отказ от необязательных функций не блокирует основные возможности.</li>
+      </ul>
+      <p class="policy-note">
+        Приложения предназначены для пользователей любого возраста (рейтинг 0+). Мы не собираем
+        персональные данные детей и не запрашиваем сведения о возрасте или личности.
+      </p>
+    </section>
+
+    <section class="policy-section policy-card" id="files">
+      <h2>AFA.files и AFA.files TV</h2>
+      <p>
+        <span class="policy-badge">ru.afa.android.files</span>
+        <span class="policy-badge">ru.afa.android.files.tv</span>
+      </p>
+      <p>
+        AFA.files — файловый менеджер для Android 10 и новее. AFA.files TV — отдельная сборка
+        для Android TV с управлением с пульта D-pad. Приложения не передают файлы и их содержимое
+        разработчику и не используют рекламу, аналитику и трекинг.
+      </p>
+
+      <h3>Какие функции есть в AFA.files</h3>
+      <ul class="policy-list">
+        <li>Работа с общим хранилищем и съёмными носителями: просмотр папок, сортировка, создание папок, переименование, удаление, выбор папки через системный интерфейс Android.</li>
+        <li>Архивы: просмотр и распаковка ZIP, RAR/RAR5, 7z, TAR, TAR.GZ и других форматов; создание ZIP, 7z, TAR; уровень сжатия TAR.ZST.</li>
+        <li>Открытие файлов установленными приложениями, передача аудио и видео на Chromecast, миниатюры изображений, видео, PDF и текста.</li>
+        <li>Поиск по имени файла и локальный индекс содержимого документов (TXT, HTML, DOCX, PPTX, XLSX, ODT, EPUB, PDF), распознанного на устройстве текста изображений и кадров видео, а также локально распознанной речи; база индекса SQLite FTS хранится в приватном хранилище приложения.</li>
+        <li>Локальный RAG-поиск: ранжирование фрагментов (BM25F, морфология RU/EN, синонимы, хеш-эмбеддинги), ответ с цитатами и переход к источнику; всё выполняется на устройстве.</li>
+        <li>Офлайн-распознавание речи из аудио и видео встроенной моделью whisper.cpp на устройстве, без сети и без доступа к микрофону.</li>
+        <li>Поиск фото по лицу выбранного контакта в текущей папке: сравнение выполняется локально после выдачи разрешения на контакты; фото контакта и результаты сравнения не сохраняются и не отправляются.</li>
+        <li>Локальная сеть: обнаружение устройств, копирование новых файлов и синхронизация буфера обмена между сопряжёнными устройствами с одинаковым именем локальной учётной записи по защищённому соединению; автосинхронизация настроек и обоев — отдельный переключатель, выключен по умолчанию, без секретов и путей.</li>
+        <li>Сетевые хранилища SMB, SFTP и WebDAV: подключение напрямую с устройства; пароли хранятся в зашифрованном виде и исключены из экспорта и синхронизации настроек.</li>
+        <li>Режим ТВ: раздача выбранной папки/файлов нескольким телевизорам, телефонам и планшетам-приёмникам в локальной сети; пульт телевизора на телефоне (сопряжение по QR-коду или ручному коду, навигация, пауза, перемотка).</li>
+        <li>Камера по Wi‑Fi: трансляция камеры телефона или просмотр трансляции с другого устройства в локальной сети; кадры распознаются на устройстве и не сохраняются на серверах.</li>
+        <li>Интерфейс: темы Material 3, справка, поиск по настройкам, виджеты папок, закрепление в шторке, динамические ярлыки, приём «Поделиться» и плитка быстрых настроек.</li>
+      </ul>
+
+      <h3>Что есть в AFA.files TV</h3>
+      <ul class="policy-list">
+        <li>Просмотр папок и файлов с пульта D-pad; встроенный просмотр изображений, видео, аудио и текста.</li>
+        <li>Просмотр архивов и локальный поиск; индексация текстовых документов; офлайн-распознавание речи из аудио и видео на устройстве.</li>
+        <li>QR-код и код сопряжения с локальной учётной записью, управление с телефона, приём потоков файлов с телефонов и планшетов в локальной сети.</li>
+      </ul>
+
+      <h3>Разрешения и зачем они нужны</h3>
+      <div class="policy-table-wrap">
+        <table class="policy-table">
+          <thead>
+            <tr><th>Разрешение</th><th>Зачем</th><th>Обязательно</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>MANAGE_EXTERNAL_STORAGE</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code></td>
+              <td>Доступ к общему хранилищу и съёмным носителям для файлового менеджера, архивов и поиска. На Android 10 и ниже используются обычные разрешения на чтение/запись, на новых версиях — доступ ко всем файлам через системный экран.</td>
+              <td>Да, для работы с файлами</td>
+            </tr>
+            <tr>
+              <td><code>CAMERA</code></td>
+              <td>Сканирование QR-кодов, документов и трансляция камеры по Wi‑Fi. Кадры распознаются на устройстве и передаются напрямую выбранному устройству; без разрешения код можно ввести вручную.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>READ_CONTACTS</code></td>
+              <td>Поиск фото по лицу выбранного контакта в текущей папке. Контакты не сохраняются и не отправляются; можно отказать.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_LOCAL_NETWORK</code></td>
+              <td>Локальная сеть, обнаружение устройств, пульт ТВ, трансляции, сетевые хранилища SMB/SFTP/WebDAV, Chromecast. На Android 10–15 используется <code>INTERNET</code>, на Android 16+ запрашивается <code>ACCESS_LOCAL_NETWORK</code>.</td>
+              <td>Да, для сетевых функций</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code></td>
+              <td>Служебные уведомления о фоновых операциях (индексация, передача), восстановление задач после перезагрузки и поддержание бодрствования устройства во время длительных операций.</td>
+              <td>Нет</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Какие данные передаются по сети</h3>
+      <ul class="policy-list">
+        <li>В локальной сети: выбранные пользователем файлы, команды пульта, потоки камеры/экрана и буфер обмена между устройствами в одной сети. Потоки ТВ-режима и камеры защищены случайным токеном, но передаются по локальному HTTP без шифрования полезной нагрузки — используйте доверенную домашнюю сеть.</li>
+        <li>При подключении к SMB/SFTP/WebDAV данные передаются напрямую выбранному серверу пользователя.</li>
+        <li>Разработчику данные не передаются; у приложения нет собственного облака и серверов хранения пользовательских файлов.</li>
+      </ul>
+      <p class="policy-note">
+        Индекс поиска, RAG-фрагменты, OCR-кэш и извлечённый текст хранятся только в приватном
+        хранилище приложения на устройстве и не отправляются в сеть. Индексация не изменяет
+        исходные файлы. Кнопка «Очистить индекс» удаляет только локальную поисковую базу.
+      </p>
+    </section>
+
+    <section class="policy-section policy-card" id="notes">
+      <h2>AFA Notes</h2>
+      <p><span class="policy-badge">ru.afa.android.notes</span></p>
+      <p>
+        AFA Notes — приватные заметки для Android 10 и новее. Заметки, рукописный слой, аудио,
+        PDF и настройки хранятся в приватной папке приложения на устройстве и не передаются
+        разработчику. Реклама, аналитика и трекинг отсутствуют.
+      </p>
+
+      <h3>Какие функции есть</h3>
+      <ul class="policy-list">
+        <li>Создание и редактирование заметок: заголовок, текст, рукописный слой (стилус/палец), вложенные блоки.</li>
+        <li>Вставка блоков: график, аудиозапись, решение математики, OCR рукописи.</li>
+        <li>Встроенная математика: выражения, уравнения, производные, интегралы, корни, графики и пошаговый решатель с историей решений (локально).</li>
+        <li>Запись аудио с микрофона и локальное распознавание речи в текст (через AFA.files, полностью на устройстве).</li>
+        <li>Локальное распознавание рукописного слоя (OCR) на устройстве.</li>
+        <li>Просмотр PDF, презентаций и офисных документов (DOCX, XLSX, PPTX, ODT, HTML, TXT) из заметки или по «Поделиться»/открытию файла.</li>
+        <li>Экспорт заметки в PDF: сохранить в файл, поделиться или отправить в AFA.files.</li>
+        <li>Режим показа заметок (презентация) со слайдами для большого экрана; виджет последних заметок; аналитика решений локально.</li>
+        <li>Локальная синхронизация заметок между устройствами в одной сети по защищённому соединению.</li>
+        <li>Интеграции: заметки к событиям AFA Calendar, контекстные подсказки AFA Keyboard по заголовкам заметок только по явному согласию (тела заметок не передаются), отправка в AFA.files, открытие по ссылке <code>afa-notes://</code>.</li>
+      </ul>
+
+      <h3>Разрешения и зачем они нужны</h3>
+      <div class="policy-table-wrap">
+        <table class="policy-table">
+          <thead>
+            <tr><th>Разрешение</th><th>Зачем</th><th>Обязательно</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>RECORD_AUDIO</code></td>
+              <td>Запись аудиозаметок по нажатию пользователя. Запись не ведётся в фоне, аудио не отправляется разработчику. Распознавание речи выполняется локально.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_LOCAL_NETWORK</code></td>
+              <td>Только локальная синхронизация заметок между устройствами в одной сети; передача через интернет не выполняется.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Системные уведомления и восстановление служебных задач после перезагрузки; не используются для сбора данных.</td>
+              <td>Нет</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="policy-note">
+        При отключённом микрофоне и без локальной синхронизации приложение работает полностью
+        офлайн. Заметки можно удалить в приложении или удалить приложение целиком.
+      </p>
+    </section>
+
+    <section class="policy-section policy-card" id="calendar">
+      <h2>AFA Calendar</h2>
+      <p><span class="policy-badge">ru.afa.android.calendar</span></p>
+      <p>
+        AFA Calendar — локальный календарь для Android 10 и новее. События, заметки и настройки
+        хранятся в приватной папке приложения на устройстве и не передаются разработчику.
+        Реклама, аналитика и трекинг отсутствуют.
+      </p>
+
+      <h3>Какие функции есть</h3>
+      <ul class="policy-list">
+        <li>События, планы, напоминания и граф событий: связи, контекст и перераспределение времени.</li>
+        <li>Импорт событий по ссылке и односторонняя синхронизация с Google Календарём по секретному iCal-адресу (по желанию пользователя).</li>
+        <li>Необязательные контекстные функции: погода перед событием, оценка зарядки и активности; работают только при явном включении.</li>
+        <li>Локальная синхронизация между устройствами в одной сети.</li>
+        <li>Интеграция с AFA Notes (заметки к событиям) и AFA Keyboard (доступ к метаданным событий — названиям и времени — для контекстных подсказок).</li>
+      </ul>
+
+      <h3>Разрешения и зачем они нужны</h3>
+      <div class="policy-table-wrap">
+        <table class="policy-table">
+          <thead>
+            <tr><th>Разрешение</th><th>Зачем</th><th>Обязательно</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code></td>
+              <td>Необязательные контекстные функции: погода перед событием и локальные оценки. Работают только при явном включении; можно отказать.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>ACTIVITY_RECOGNITION</code></td>
+              <td>Необязательная оценка физической активности для контекстных подсказок; работает только при явном включении.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>PACKAGE_USAGE_STATS</code></td>
+              <td>Необязательная статистика использования приложений для контекстных функций; выдаётся отдельно в системных настройках и работает только при явном включении.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+              <td>Импорт событий по ссылке, односторонняя синхронизация с Google Календарём по iCal-адресу и запрос погоды. Используются только для выбранных пользователем функций.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>ACCESS_LOCAL_NETWORK</code></td>
+              <td>Локальная синхронизация между устройствами в одной сети.</td>
+              <td>Нет</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Напоминания о событиях и восстановление напоминаний после перезагрузки.</td>
+              <td>Нет</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="policy-note">
+        При запросе погоды и синхронизации с Google Календарём приложение обращается напрямую
+        к стороннему сервису/указанной пользователем ссылке; разработчик эти запросы не получает
+        и не хранит. Без включённых сетевых функций календарь работает офлайн.
+      </p>
+    </section>
+
+    <section class="policy-section policy-card" id="keyboard">
+      <h2>AFA Keyboard</h2>
+      <p><span class="policy-badge">ru.afa.android.keyboard</span></p>
+      <p>
+        AFA Keyboard — локальная клавиатура для Android 10 и новее. В манифесте нет сетевых
+        разрешений и сетевого кода: интернет не используется. История ввода не записывается
+        и не логируется; в паролях и защищённых полях подсказки, события и анализ отключаются
+        автоматически.
+      </p>
+
+      <h3>Какие функции есть</h3>
+      <ul class="policy-list">
+        <li>Русская и английская раскладки, настраиваемые строки клавиш (2–4 ряда, до 12 клавиш в ряду), Shift и Backspace.</li>
+        <li>Встроенный частотный словарь FrequencyWords (ru/en) и локальные подсказки без сети.</li>
+        <li>Контекстные подсказки <code>afa::</code> — строятся локально из доступных метаданных AFA Notes, AFA Calendar и AFA.files по явному согласию.</li>
+        <li>Экспериментальный AE wave пост-анализ (AE Arch Engine) — выполняется на устройстве в фоне и только при явном включении; текст не покидает устройство и не сохраняется.</li>
+        <li>Темы, обои под клавиатурой с размытием/стеклом или прозрачный режим; настройки и выбранные обои хранятся в приватной папке приложения.</li>
+        <li>Пресеты для приложений, буфер обмена и элементы управления вводом; резервное копирование отключено.</li>
+      </ul>
+
+      <h3>Разрешения и зачем они нужны</h3>
+      <div class="policy-table-wrap">
+        <table class="policy-table">
+          <thead>
+            <tr><th>Разрешение</th><th>Зачем</th><th>Обязательно</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>READ_CONTACTS</code></td>
+              <td>Только при явном включении источника имён контактов для подсказок. Имена остаются в памяти устройства и не сохраняются; можно отказать.</td>
+              <td>Нет</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="policy-note">
+        AFA Keyboard не имеет разрешений на интернет и не передаёт набранный текст, имена
+        контактов, историю ввода или телеметрию за пределы устройства.
+      </p>
+    </section>
+
+    <section class="policy-section policy-card" id="shared">
+      <h2>Хранение, удаление и права пользователя</h2>
+      <ul class="policy-list">
+        <li><strong>Где хранятся данные.</strong> В приватном хранилище приложения на устройстве и/или в файлах, которые пользователь явно сохранил или экспортировал (например, PDF, заметки, архивы, файлы в выбранной папке).</li>
+        <li><strong>Срок хранения.</strong> Данные хранятся на устройстве столько, сколько пользователь их хранит. Разработчик к ним доступа не имеет.</li>
+        <li><strong>Удаление.</strong> Пользователь может удалить данные в самом приложении (заметки, события, индекс поиска, настройки) или удалить приложение — приватные данные приложения удаляются системой. Экспортированные файлы остаются там, куда пользователь их сохранил.</li>
+        <li><strong>Отзыв разрешений.</strong> Доступ к файлам, камере, контактам, микрофону, геолокации, активности и уведомлениям можно отозвать в настройках Android в любой момент.</li>
+        <li><strong>Доступ и исправление.</strong> Поскольку разработчик не получает и не хранит пользовательские данные, у него нет к ним доступа для выдачи копии или изменения — пользователь управляет ими напрямую на устройстве.</li>
+        <li><strong>Безопасность.</strong> Пароли сетевых хранилищ и сопряжений хранятся в зашифрованном виде на устройстве. Локальные соединения между устройствами AFA защищены случайным токеном; потоки ТВ-режима и камеры передаются по локальному HTTP без шифрования полезной нагрузки и предназначены для доверенной домашней сети.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section policy-card" id="changes">
+      <h2>Изменения политики</h2>
+      <p>
+        Мы можем обновлять эту политику при изменении функций приложений или требований
+        законодательства. Актуальная редакция всегда публикуется по этому адресу;
+        дата вступления в силу указана в начале страницы. Существенные изменения, затрагивающие
+        обработку данных, будут отражены в описании обновления приложения.
+      </p>
+    </section>
+
+    <section class="policy-section policy-card" id="contacts">
+      <h2>Контакты разработчика</h2>
+      <p>
+        Приложения AFA разрабатывает Андрей Фирстов. По вопросам, связанным с конфиденциальностью
+        и работой приложений, можно связаться любым способом:
+      </p>
+      <ul class="policy-list">
+        <li>Почта: <a href="mailto:firstovandre800@gmail.com">firstovandre800@gmail.com</a></li>
+        <li>Telegram: <a href="https://t.me/afa_air_power" target="_blank" rel="noopener">@afa_air_power</a></li>
+        <li>ВКонтакте: <a href="https://vk.com/afa_air_power" target="_blank" rel="noopener">vk.com/afa_air_power</a></li>
+        <li>Сайт: <a href="https://afa-air-power.github.io/">afa-air-power.github.io</a></li>
+        <li>GitHub: <a href="https://github.com/afa-air-power" target="_blank" rel="noopener">github.com/afa-air-power</a></li>
+      </ul>
+      <div class="links policy-footer-links">
+        <a class="btn" href="../">Вернуться на главную</a>
+        <a class="btn btn--ghost" href="#top">Наверх</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 Андрей Фирстов</span>
+    <span><a href="../">Главная</a> · Политика конфиденциальности приложений AFA</span>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector('.theme-toggle');
+      var meta = document.getElementById('theme-color');
+      if (!toggle) return;
+
+      function current() {
+        var theme = root.dataset.theme;
+        if (theme === 'light' || theme === 'dark') return theme;
+        return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+          ? 'dark'
+          : 'light';
+      }
+
+      function sync() {
+        if (!root.dataset.theme) root.dataset.theme = current();
+        var dark = current() === 'dark';
+        toggle.setAttribute('aria-label', dark ? 'Включить светлую тему' : 'Включить тёмную тему');
+        toggle.setAttribute('title', dark ? 'Светлая тема' : 'Тёмная тема');
+        if (meta) meta.setAttribute('content', dark ? '#0d1117' : '#faebd7');
+      }
+
+      sync();
+
+      toggle.addEventListener('click', function () {
+        root.dataset.theme = current() === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+        sync();
+      });
+    })();
+  </script>
+</body>
+</html>
